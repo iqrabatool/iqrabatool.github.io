@@ -171,6 +171,15 @@
             color: var(--dark-burgundy);
         }
 
+        .news-thumb {
+            float: right;
+            width: 210px;
+            margin: 0 0 1rem 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(139, 21, 56, 0.25);
+            cursor: pointer;
+        }
+
         /* Carousel Controls */
         .carousel-controls {
             display: flex;
@@ -384,6 +393,10 @@
                 font-size: 1.4rem;
             }
 
+            .news-thumb {
+                width: 110px;
+            }
+
             .degree-title {
                 font-size: 1.4rem;
             }
@@ -418,7 +431,18 @@
         <div class="news-carousel-container">
             <div class="carousel-wrapper">
                 <div class="carousel-track" id="carouselTrack">
-                    <!-- News Card 1 - NEWEST -->
+                    <!-- News Card 0 - NEWEST -->
+                    <div class="news-card">
+                        <span class="news-date">🌟 December 2026</span>
+                        <a href="paper1.png" target="_blank" rel="noopener"><img src="paper1.png" alt="IEEE OJ-COMS Top 5 Most Popular Papers in Quantum Communications 2026" class="news-thumb"></a>
+                        <h3 class="news-title">Ranked #1 Most Popular Paper in Quantum Communications by IEEE OJ-COMS!</h3>
+                        <p class="news-content">
+                            Honored that our paper <strong>"Quantum-Enhanced Massive MIMO Beamforming for 6G IoT Networks: A QAOA-Based Optimization Framework"</strong> was named the <strong>#1 most popular paper</strong> in the IEEE ComSoc <strong>Top 5 Most Popular Papers in Quantum Communications 2026</strong> list for the <strong>IEEE Open Journal of the Communications Society (OJ-COMS)</strong>. Grateful to my co-authors and to everyone who has been reading this work!
+                        </p>
+                        <span class="news-badge">🏆 Top Paper Recognition</span>
+                    </div>
+
+                    <!-- News Card 1 -->
                     <div class="news-card">
                         <span class="news-date">🎉 February 2026</span>
                         <h3 class="news-title">Paper Accepted at IEEE INFOCOM Workshop 2026 in Tokyo, Japan!</h3>
